@@ -1,23 +1,25 @@
-# ChatGPT多端互联 Android 0.7.0
+# ChatGPT多端互联 Android 0.8.0
 
-[直接下载安卓安装包](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.7.0.apk) · [GitHub 下载](https://github.com/TaiYiang/desklink-android/releases/latest/download/DeskLink-Android.apk) · [版本记录](https://github.com/TaiYiang/desklink-android/releases)
+[直接下载安卓安装包](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.8.0.apk) · [GitHub 下载](https://github.com/TaiYiang/desklink-android/releases/latest/download/DeskLink-Android.apk) · [版本记录](https://github.com/TaiYiang/desklink-android/releases)
 
 ## 本次更新
 
-- 「桌面连接」更名为「ChatGPT多端互联」。电脑和手机使用同一枚显示器与手机图标。
-- 安卓在「连接 → 主题」选择「跟随系统」「浅色」或「深色」。无需配对即可设置。项目列表、会话、输入框、弹窗和附件预览支持深浅两套配色。图片和 PDF 内容保留原色。
-- Windows 0.7.0 的主题选项在面板右上角。两端默认跟随各自的系统，分别记住选择。切换主题无需重启或重新配对。
+- 会话输入框上方常驻「图片」「文件」两个入口。可以只发附件，也可以加上说明。文件名和上传进度会显示在手机上。旧连接缺少上传功能时，点按钮会显示升级与重新配对步骤。
+- 点击发送后立即显示本机消息，依次显示发送进度和电脑回执。已排队表示电脑队列已接收。电脑会话出现对应消息后，手机合并本地消息。未提交会恢复草稿，结果待核对时请先查看电脑，避免重复发送。
+- 输入框为空时，闲置会话的发送箭头置灰。有文字或附件时箭头可用。电脑正在执行任务时，方块用于停止当前任务，输入内容后变为排队箭头。旋转圆环表示正在处理，时钟表示排队或等待确认。
+- 使用新版电脑面板时，点停止方块后会显示会话标题，确认后只请求停止当前这一轮。旁聊、未获授权、待回答问题或无法核对当前任务时，停止功能不可用。停止任务不会撤销已经执行过的操作，也不会删除队列里的消息。
+- 当前会话优先刷新，发送后短时间内加快核对。手机切到后台时暂停刷新。
 
 ## 如何更新
 
-1. 保存草稿，打开原应用的「连接」页，点「检查并安装更新」，按安卓提示确认覆盖安装。取消后可点「继续安装」。无需卸载旧版。
-2. 如果应用内下载失败，用系统浏览器打开[安卓直链](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.7.0.apk)，在浏览器「下载管理」中打开 DeskLink-Android-0.7.0.apk。应用内下载也支持「另存安装包」。
-3. 只更新手机时，电脑仍在分享即可沿用原配对。更换电脑面板时，先保存草稿、停止旧连接，再在新版面板生成配对码并用手机重新扫码。
+1. 保存草稿，在原应用的「连接」页点「检查并安装更新」，按安卓提示覆盖安装。取消后可点「继续安装」。也可用手机浏览器打开[安卓直链](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.8.0.apk)，在浏览器下载管理中打开 APK。
+2. 电脑端打开「ChatGPT多端互联」0.8.0。旧面板仍运行时请先保存未发送的内容，停止旧连接，再在新版生成配对码。
+3. 在手机「连接」页扫码。两端数字一致时在电脑上允许连接。确认手机显示「电脑端 0.8.0 · 支持图片和文件」，再进入会话。保存旧版程序或只更新 APK 无法为正在运行的旧电脑进程增加功能。
 
-## 主要功能
+## 附件与使用范围
 
-在「连接」页扫码，通过同一 Wi-Fi 或 HTTPS 中转连接电脑。核对两端数字一致后，在电脑端允许配对。在「会话」页按项目查看本机 Codex 桌面端的未归档会话，支持搜索、筛选、最近完成置顶、回复、回答选择题、切换模型和压缩上下文。普通 ChatGPT 云端聊天暂未接入。权限审批和密码仍在电脑处理。
+每条消息可附一个非空文件，最大 12 MiB。支持 JPG、PNG、GIF、WebP、PDF、DOCX、XLSX、PPTX 和常见 UTF-8 文本。图片通过桌面图片队列提交，短文本附正文，其他文档附电脑本地引用。电脑保存在 %LOCALAPPDATA%\DeskLink\Inbox 的会话目录中。
 
-使用 Windows 0.6.0 或更高版本时，点输入框左侧「＋」可发送图片、文档或文本。每个附件最大 12 MiB。已提交文件保存在电脑的 %LOCALAPPDATA%\DeskLink\Inbox 下。
+支持同一 Wi-Fi 或 HTTPS 中转，以及「跟随系统」「浅色」「深色」三种主题。配对后可查看本机 Codex 桌面端未归档会话、续聊、回答选择题、切换模型和压缩上下文。普通 ChatGPT 云端聊天暂未接入。请勿分享配对码。发送消息可能触发任务和费用。
 
-本项目是独立开发的配对工具。请勿分享配对码。发送消息可能触发电脑任务和费用。安装包沿用 app.desklink.mobile 包名和原签名，下载文件名保留 DeskLink 以兼容旧版更新。GitHub 发布页提供 SHA256SUMS.txt。
+本项目是独立开发的工具。安装包沿用 app.desklink.mobile 包名和原签名，下载文件名保留 DeskLink 以兼容旧版更新。GitHub 发布页提供 SHA256SUMS.txt。
