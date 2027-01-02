@@ -1,5 +1,7 @@
 # ChatGPT多端互联
 
+**简体中文** · [繁體中文](docs/zh-TW.md) · [English](docs/en.md) · [日本語](docs/ja.md) · [한국어](docs/ko.md) · [Español](docs/es.md) · [Français](docs/fr.md) · [Deutsch](docs/de.md) · [Português (Brasil)](docs/pt-BR.md) · [Русский](docs/ru.md)
+
 在安卓手机上查看 Windows 电脑的 Codex 项目、跟进任务、向原会话发消息。支持同一 Wi-Fi 和已配置的 HTTPS 中转。两端无需注册额外账号，电脑上的 Codex 桌面应用需要已能正常使用。
 
 **[下载 Windows x64 安装包](https://github.com/TaiYiang/ChatGPT-desklink-android/releases/latest/download/ChatGPT-DeskLink-Windows-x64.msi)**　 · 　**[下载 Android 安装包](https://github.com/TaiYiang/ChatGPT-desklink-android/releases/latest/download/DeskLink-Android.apk)**　 · 　[校验文件](https://github.com/TaiYiang/ChatGPT-desklink-android/releases/latest/download/SHA256SUMS.txt)　 · 　[版本记录](https://github.com/TaiYiang/ChatGPT-desklink-android/releases)
@@ -37,7 +39,7 @@ Windows 0.12.2 的 MSI **未进行 Windows 发布者签名**，系统可能提�
 
 | 要做的事 | 在手机上的操作 |
 | --- | --- |
-| 跟进项目 | 在「会话」页查看项目及未归档会话，包括暂时不活跃的记录。目录约每两秒刷新，实际速度取决于网络和电脑写入记录的时间。「刚有进展」表示近期有新记录。 |
+| 跟进项目 | 在「会话」页查看项目及未归档会话，包括暂时不活跃的记录。目录约每两秒刷新，实际速度取决于网络和电脑写入记录的时间。「最新完成」标记最近结束的任务，「刚有进展」表示近期有新记录。 |
 | 续聊与附件 | 输入文字后点箭头直接发送。可点「图片」或「文件」，每条最多一个非空附件，上限 12 MiB，支持常用图片、Office 文档、PDF 和文本。电脑把已提交的文件保存在当前用户的 DeskLink / Inbox 下。 |
 | 切回应用 | 正常切回时保留原页面、筛选、滚动位置和草稿，在原地刷新。暂时离线时显示上次内容。若系统回收进程，需要重新核对配对，未保存的草稿可能丢失。 |
 | 撤回排队消息 | 双端使用 0.10.0 或更高版本时，输入区上方可点「撤回排队消息」。仅支持本次配对下手机发出且仍在队列中的文字、图片和文件。以电脑确认删除为准。撤回不删除已上传到电脑的附件，已开始处理的消息无法撤回。 |
@@ -57,7 +59,7 @@ Windows 0.12.2 的 MSI **未进行 Windows 发布者签名**，系统可能提�
 ## 连接问题
 
 - 同一 Wi-Fi 下先试 IPv4，若电脑提供 IPv6 链路本地地址，还会尝试同一 Wi-Fi 的 IPv6，最后试系统 IPv4。局域网不会自动切到公网。电脑显示「收到局域网连接」仅说明端口收到连接。只有核对数字并授权后才能读取会话。
-- 连接失败时，在电脑还显示配对码时点手机的「用浏览器检测」。看到 desklink-ok 表示手机浏览器能访问电脑 IPv4 端口。若提示权限受限，点「打开应用设置」检查联网权限。如果始终无法访问，请确认两端接入同一个允许设备互访的网络，检查电脑防火墙是否允许应用连接。换网后请生成新码。
+- 局域网连接失败时，先确认手机已打开 Wi-Fi 并接入与电脑相同的网络。趁电脑仍显示配对码，在手机上点「用浏览器检测」。看到 desklink-ok 表示手机浏览器能访问电脑 IPv4 端口。若提示权限受限，点「打开应用设置」检查联网权限。如果始终无法访问，请确认两端接入同一个允许设备互访的网络，检查电脑防火墙是否允许应用连接。换网后请生成新码。
 - 远程连接使用内置 Pages 配对码时，新版手机会检测 Pages 和 Worker，自动使用可达的入口。网络切换后可点「重试连接」。证书验证失败时请核对域名和手机时间，勿忽略安全提示。手机流量不能直连只在家中 Wi-Fi 内可用的地址。切换连接方式后需重新扫码。
 - 远程连接要求两端都能访问已配置的 HTTPS 中转。安装包不含中转密钥。换电脑时需重新配置中转凭据，请勿公开密钥。
 - 需要检查下载文件时，在存放安装包的文件夹中打开 PowerShell，运行下面的命令，对照同一版本的 [SHA256SUMS.txt](https://github.com/TaiYiang/ChatGPT-desklink-android/releases/latest/download/SHA256SUMS.txt) 核对对应文件。任一结果不符请停止安装。
