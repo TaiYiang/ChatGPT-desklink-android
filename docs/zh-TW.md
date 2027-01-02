@@ -1,6 +1,6 @@
 # ChatGPT 多端互聯｜Windows 與 Android
 
-[简体中文](../README.md) · **繁體中文** · [English](en.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md) · [Русский](ru.md)
+[简体中文](../README.md) · **繁體中文** · [English](en.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md) · [Русский](ru.md)
 
 用手機查看電腦上 Codex 的工作進度，開啟原本的對話並接著傳送訊息。這是獨立開發的第三方工具，僅同步 Windows 電腦上 Codex 桌面版可讀取的專案與未封存對話，不含一般 ChatGPT 雲端聊天。
 

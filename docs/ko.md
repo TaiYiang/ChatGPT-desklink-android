@@ -1,6 +1,6 @@
 # ChatGPT DeskLink 사용 안내
 
-[简体中文](../README.md) · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · **한국어** · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md) · [Русский](ru.md)
+[简体中文](../README.md) · [繁體中文](zh-TW.md) · [English](en.md) · **한국어** · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md) · [Русский](ru.md)
 
 Android 휴대전화에서 Windows PC의 Codex 작업 진행 상황을 확인하고 기존 대화를 이어 가세요. DeskLink는 독립적으로 개발된 타사 도구입니다. PC의 Codex 데스크톱 앱에서 읽을 수 있는 프로젝트와 보관 처리하지 않은 대화만 동기화합니다. 일반 ChatGPT 클라우드 대화는 포함되지 않습니다.
 

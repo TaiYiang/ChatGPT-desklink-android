@@ -1,6 +1,6 @@
 # ChatGPT多端互联
 
-**简体中文** · [繁體中文](docs/zh-TW.md) · [English](docs/en.md) · [日本語](docs/ja.md) · [한국어](docs/ko.md) · [Español](docs/es.md) · [Français](docs/fr.md) · [Deutsch](docs/de.md) · [Português (Brasil)](docs/pt-BR.md) · [Русский](docs/ru.md)
+**简体中文** · [繁體中文](docs/zh-TW.md) · [English](docs/en.md) · [한국어](docs/ko.md) · [Español](docs/es.md) · [Français](docs/fr.md) · [Deutsch](docs/de.md) · [Português (Brasil)](docs/pt-BR.md) · [Русский](docs/ru.md)
 
 在安卓手机上查看 Windows 电脑的 Codex 项目、跟进任务、向原会话发消息。支持同一 Wi-Fi 和已配置的 HTTPS 中转。两端无需注册额外账号，电脑上的 Codex 桌面应用需要已能正常使用。
 

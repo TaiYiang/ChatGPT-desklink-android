@@ -1,6 +1,6 @@
 # Guide de ChatGPT DeskLink pour Windows et Android
 
-[简体中文](../README.md) · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · **Français** · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md) · [Русский](ru.md)
+[简体中文](../README.md) · [繁體中文](zh-TW.md) · [English](en.md) · [한국어](ko.md) · [Español](es.md) · **Français** · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md) · [Русский](ru.md)
 
 Suivez une tâche Codex depuis votre téléphone et reprenez la conversation d’origine. DeskLink est un outil tiers indépendant. Il synchronise les projets et conversations non archivées accessibles à Codex sur votre PC. Les conversations ordinaires de ChatGPT dans le cloud restent hors de ce périmètre.
 
