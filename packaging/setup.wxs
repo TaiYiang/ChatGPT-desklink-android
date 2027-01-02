@@ -1,0 +1,27 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="ChatGPT多端互联" Manufacturer="TaiYiang" Version="$(var.Version)" UpgradeCode="0CF67D84-F4E8-4FF1-9324-586749DC14F2" Language="2052" Codepage="936" Scope="perUser" InstallerVersion="500">
+    <SummaryInformation Description="ChatGPT多端互联 $(var.Version) x64" Codepage="936" />
+    <MajorUpgrade DowngradeErrorMessage="已安装较新版本的 ChatGPT多端互联。" />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+    <Icon Id="Product.ico" SourceFile="desktop-connect\desk.ico"/>
+    <Property Id="ARPPRODUCTICON" Value="Product.ico"/>
+    <Property Id="ARPNOMODIFY" Value="1"/>
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="INSTALLFOLDER" Name="ChatGPTDeskLink">
+        <Component Id="Client" Guid="F2877074-62AD-4B06-A2A8-E647DFA8FD63">
+          <RegistryValue Root="HKCU" Key="Software\TaiYiang\ChatGPTDeskLink" Name="Installed" Type="string" Value="$(var.Version)" KeyPath="yes"/>
+          <File Id="Panel" Source="$(var.Stage)\ChatGPT多端互联.exe" />
+          <File Id="Host" Source="$(var.Stage)\DeskLink.Host.exe" />
+          <File Id="Menu" Source="$(var.Stage)\DeskLink.Menu.exe" />
+          <File Id="Native" Source="$(var.Stage)\koffi.node" />
+          <File Id="Notices" Source="$(var.Stage)\ThirdPartyNotices.txt" />
+          <File Id="Gateway" Source="$(var.Stage)\pages.enabled" />
+          <Shortcut Id="StartApp" Directory="ProgramMenuFolder" Name="ChatGPT多端互联" Target="[#Panel]" WorkingDirectory="INSTALLFOLDER" Icon="Product.ico"/>
+          <RemoveFolder Id="RemoveInstall" Directory="INSTALLFOLDER" On="uninstall"/>
+        </Component>
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder"/>
+    <Feature Id="App" Title="ChatGPT多端互联" Level="1"><ComponentRef Id="Client"/></Feature>
+  </Package>
+</Wix>

@@ -8,10 +8,10 @@ Suivez une tâche Codex depuis votre téléphone et reprenez la conversation d�
 
 ## Installer les deux applications
 
-Les interfaces sont en chinois simplifié. Ce guide reprend les libellés visibles à l’écran. Téléchargez le MSI et l’APK de la même version. Les archives « Source code » de GitHub contiennent uniquement les guides et les illustrations.
+Les interfaces sont en chinois simplifié. Ce guide reprend les libellés visibles à l’écran. Téléchargez le MSI et l’APK de la même version. Depuis la version 0.13.0, le code de Windows, d’Android et du relais est disponible sous [licence MIT](../LICENSE). Consultez le [guide de compilation](../BUILD.md).
 
 - **Windows 10 ou 11 x64** — Vérifiez que Codex fonctionne. Le MSI **ne porte pas de signature d’éditeur**. Vérifiez sa provenance et son empreinte selon les instructions en fin de page avant de l’installer. Recherchez **ChatGPT多端互联** dans le menu Démarrer. L’installation concerne l’utilisateur actuel. Aucun compte DeskLink, outil en ligne de commande ou ajout de Node.js n’est nécessaire.
-- **Android 8.0 ou version ultérieure** — Ouvrez l’APK depuis Téléchargements et suivez les indications. Si GitHub est inaccessible, utilisez le [miroir Android 0.12.2](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.12.2.apk). Pour lire les codes de réseau local avec IPv6, installez d’abord la version 0.12.2 ou ultérieure sur le téléphone.
+- **Android 8.0 ou version ultérieure** — Ouvrez l’APK depuis Téléchargements et suivez les indications. Si GitHub est inaccessible, utilisez le [miroir Android 0.13.0](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.13.0.apk). Pour lire les codes de réseau local avec IPv6, installez d’abord la version 0.12.2 ou ultérieure sur le téléphone.
 
 ## 1. Générer le code sur le PC
 
@@ -49,6 +49,7 @@ Les actions peuvent lancer des outils et consommer votre quota. En cas de doute 
 ## Mettre à jour ou déconnecter
 
 - Enregistrez vos brouillons. Sur Android, touchez `连接` → `检查并安装更新`. L’application interroge Pages et GitHub, puis vérifie le fichier et la signature. Confirmez l’installation dans Android.
+- Sous Windows v0.13.0, × et Alt+F4 masquent la fenêtre dans la zone de notification. Le partage reste actif. Double-cliquez sur l’icône pour rétablir la fenêtre ou faites un clic droit pour arrêter le partage ou quitter.
 - Pour mettre fin à l’accès, cliquez sur `停止连接` sur le PC. Sur le téléphone, `断开连接` efface l’association et les brouillons non envoyés. Après une coupure réseau, vérifiez sur le PC que le partage est arrêté.
 - Pour mettre à jour DeskLink sous Windows, arrêtez le partage, quittez DeskLink, installez le nouveau MSI et associez à nouveau les appareils.
 

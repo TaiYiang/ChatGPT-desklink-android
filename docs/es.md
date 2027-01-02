@@ -8,10 +8,10 @@ Consulta el progreso de una tarea de Codex desde el móvil y continúa la conver
 
 ## Instala las dos aplicaciones
 
-La interfaz está en chino simplificado. Esta guía conserva los nombres de los botones para ayudarte a encontrarlos. Descarga el MSI y el APK de la misma versión. Los archivos «Source code» de GitHub solo contienen documentación e imágenes.
+La interfaz está en chino simplificado. Esta guía conserva los nombres de los botones para ayudarte a encontrarlos. Descarga el MSI y el APK de la misma versión. Desde v0.13.0, el código de Windows, Android y el servidor de retransmisión se publica con [licencia MIT](../LICENSE). Consulta la [guía de compilación](../BUILD.md).
 
 - **Windows 10 u 11 x64** — Comprueba que Codex funciona. El MSI **carece de firma del editor**. Verifica el origen y el archivo según las instrucciones del final antes de instalarlo. Busca **ChatGPT多端互联** en Inicio. Se instala para el usuario actual, sin necesidad de crear una cuenta de DeskLink ni de instalar Node.js o una CLI.
-- **Android 8.0 o posterior** — Abre el APK desde Descargas y sigue las indicaciones. Si GitHub no está disponible, usa la [descarga alternativa de Android 0.12.2](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.12.2.apk). Para leer códigos de red local con IPv6, actualiza primero la aplicación del móvil a la versión 0.12.2 o posterior.
+- **Android 8.0 o posterior** — Abre el APK desde Descargas y sigue las indicaciones. Si GitHub no está disponible, usa la [descarga alternativa de Android 0.13.0](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.13.0.apk). Para leer códigos de red local con IPv6, actualiza primero la aplicación del móvil a la versión 0.12.2 o posterior.
 
 ## 1. Genera el código en el PC
 
@@ -49,6 +49,7 @@ Las acciones pueden ejecutar herramientas y consumir cuota del modelo. Si tienes
 ## Actualizar y desconectar
 
 - Guarda tus borradores. En Android pulsa `连接` → `检查并安装更新`. La aplicación consulta Pages y GitHub y verifica el paquete y la firma. Confirma la instalación en Android.
+- En Windows v0.13.0, × y Alt+F4 ocultan la ventana en la bandeja del sistema. El acceso sigue activo. Haz doble clic en el icono para volver o usa el botón derecho para detener el acceso o salir.
 - Para finalizar el acceso, pulsa `停止连接` en el PC. En el móvil, `断开连接` borra la vinculación y los borradores sin enviar. Si se interrumpe la red, comprueba en el PC que se haya detenido el acceso.
 - Para actualizar Windows, detén la conexión, sal de DeskLink, instala el nuevo MSI y vuelve a vincular el móvil.
 

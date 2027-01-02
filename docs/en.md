@@ -8,10 +8,10 @@ Check on a Codex task from your phone, open the original conversation and send a
 
 ## Install on both devices
 
-The apps use Simplified Chinese. The labels below match the buttons on screen. Download the MSI and APK from the same release. GitHub’s “Source code” archives contain only guides and illustrations.
+The apps use Simplified Chinese. The labels below match the buttons on screen. Download the MSI and APK from the same release. From v0.13.0, the Windows, Android and relay source is available under the [MIT license](../LICENSE). See the [build guide](../BUILD.md).
 
 - **Windows 10 or 11 x64** — Open Codex and make sure it works. The MSI is **unsigned**. Check the source and verify the file as described below before running it. Install for the current user, then search for **ChatGPT多端互联** in Start. No separate DeskLink account, CLI or Node.js installation is required.
-- **Android 8.0 or later** — Open the APK from Downloads and follow the Android prompts. If GitHub is unavailable, use the [Android 0.12.2 mirror](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.12.2.apk). Update Android to 0.12.2 or later before scanning a LAN code that includes IPv6.
+- **Android 8.0 or later** — Open the APK from Downloads and follow the Android prompts. If GitHub is unavailable, use the [Android 0.13.0 mirror](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.13.0.apk). Update Android to 0.12.2 or later before scanning a LAN code that includes IPv6.
 
 ## 1. Create a pairing code on Windows
 
@@ -49,6 +49,7 @@ Actions may run tools and consume model quota. If delivery is uncertain, check t
 ## Update or disconnect
 
 - Save drafts first. On Android choose `连接` → `检查并安装更新`. The app checks Pages and GitHub, verifies the package and signature, then asks Android to install it. Confirm the system prompt.
+- In Windows v0.13.0, × and Alt+F4 hide the panel in the system tray. Sharing continues. Double-click the icon to restore the panel, or right-click it to stop sharing or quit.
 - To end access, click `停止连接` on the PC. On the phone, `断开连接` clears the pairing and unsent drafts. If the network dropped, confirm on the PC that sharing stopped.
 - To upgrade Windows, stop sharing, exit DeskLink, install the new MSI and pair again.
 

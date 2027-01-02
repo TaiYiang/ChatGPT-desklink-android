@@ -1,0 +1,4 @@
+DeskLink for Android
+QR code decoding uses ZXing core 3.5.3, Copyright ZXing authors.
+https://github.com/zxing/zxing
+Apache License 2.0, see LICENSE-2.0.txt

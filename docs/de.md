@@ -8,10 +8,10 @@ Verfolge Codex-Aufgaben auf dem Smartphone und schreibe im ursprünglichen Chat 
 
 ## Beide Apps installieren
 
-Die Benutzeroberfläche ist auf Chinesisch (Kurzzeichen). Die Anleitung zeigt die Schaltflächen mit ihrer Originalbeschriftung. Lade MSI und APK aus derselben Version herunter. Die „Source code“-Archive von GitHub enthalten nur Anleitungen und Bilder.
+Die Benutzeroberfläche ist auf Chinesisch (Kurzzeichen). Die Anleitung zeigt die Schaltflächen mit ihrer Originalbeschriftung. Lade MSI und APK aus derselben Version herunter. Ab v0.13.0 steht der Quellcode für Windows, Android und den Relay-Server unter der [MIT-Lizenz](../LICENSE). Siehe [Build-Anleitung](../BUILD.md).
 
 - **Windows 10 oder 11 x64** — Prüfe zuerst, ob Codex funktioniert. Das MSI-Paket ist **nicht vom Herausgeber signiert**. Prüfe vor der Installation die Quelle und die Datei wie unten beschrieben. Suche anschließend im Startmenü nach **ChatGPT多端互联**. Die Installation gilt für das aktuelle Benutzerkonto. Du brauchst weder ein DeskLink-Konto noch eine separate Installation von Node.js oder einer CLI.
-- **Android ab 8.0** — Öffne die APK in den Downloads und folge den Anweisungen. Falls GitHub nicht erreichbar ist, nutze den [alternativen Download für Android 0.12.2](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.12.2.apk). Für LAN-Codes mit IPv6-Adresse muss auf dem Smartphone mindestens Version 0.12.2 installiert sein.
+- **Android ab 8.0** — Öffne die APK in den Downloads und folge den Anweisungen. Falls GitHub nicht erreichbar ist, nutze den [alternativen Download für Android 0.13.0](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.13.0.apk). Für LAN-Codes mit IPv6-Adresse muss auf dem Smartphone mindestens Version 0.12.2 installiert sein.
 
 ## 1. Kopplungscode am PC erstellen
 
@@ -49,6 +49,7 @@ Aktionen können Werkzeuge ausführen und Modellkontingent verbrauchen. Prüfe b
 ## Aktualisieren und trennen
 
 - Sichere deine Entwürfe. Tippe unter Android auf `连接` → `检查并安装更新`. Die App fragt Pages und GitHub ab und prüft Paket und Signatur. Bestätige die Installation in Android.
+- Unter Windows v0.13.0 blenden × und Alt+F4 das Fenster aus. Die Freigabe bleibt aktiv. Ein Doppelklick auf das Symbol im Infobereich öffnet das Fenster wieder. Per Rechtsklick kannst du die Freigabe oder die App beenden.
 - Klicke zum Beenden der Freigabe am PC auf `停止连接`. Auf dem Smartphone löscht `断开连接` die Kopplung und ungesendete Entwürfe. Prüfe nach einem Netzausfall am PC, ob die Freigabe beendet ist.
 - Für ein Update unter Windows beendest du die Freigabe und DeskLink, installierst das neue MSI-Paket und koppelst die Geräte erneut.
 

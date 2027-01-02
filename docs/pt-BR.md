@@ -8,10 +8,10 @@ Acompanhe uma tarefa do Codex pelo celular e continue a conversa original. O Des
 
 ## Instale nos dois dispositivos
 
-As interfaces estão em chinês simplificado. Este guia mantém os nomes dos botões como aparecem na tela. Baixe o MSI e o APK da mesma versão. Os pacotes “Source code” do GitHub contêm apenas guias e imagens.
+As interfaces estão em chinês simplificado. Este guia mantém os nomes dos botões como aparecem na tela. Baixe o MSI e o APK da mesma versão. Desde a versão 0.13.0, o código do Windows, do Android e do servidor de retransmissão está disponível sob a [licença MIT](../LICENSE). Consulte o [guia de compilação](../BUILD.md).
 
 - **Windows 10 ou 11 x64** — Confira se o Codex funciona. O MSI **não tem assinatura do fornecedor**. Verifique a origem e o arquivo conforme as instruções no fim da página antes de instalar. Procure **ChatGPT多端互联** no menu Iniciar. A instalação vale para o usuário atual. Você não precisa criar uma conta do DeskLink nem instalar Node.js ou uma CLI.
-- **Android 8.0 ou superior** — Abra o APK em Downloads e siga as instruções. Se o GitHub estiver indisponível, use o [link alternativo do Android 0.12.2](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.12.2.apk). Para ler códigos de rede local com IPv6, atualize primeiro o aplicativo do celular para a versão 0.12.2 ou superior.
+- **Android 8.0 ou superior** — Abra o APK em Downloads e siga as instruções. Se o GitHub estiver indisponível, use o [link alternativo do Android 0.13.0](https://desklink-taiyiang.pages.dev/android/DeskLink-Android-0.13.0.apk). Para ler códigos de rede local com IPv6, atualize primeiro o aplicativo do celular para a versão 0.12.2 ou superior.
 
 ## 1. Gere o código de pareamento no PC
 
@@ -49,6 +49,7 @@ As ações podem executar ferramentas e consumir a cota do modelo. Em caso de d�
 ## Atualizar e desconectar
 
 - Salve os rascunhos. No Android, toque em `连接` → `检查并安装更新`. O aplicativo consulta o Pages e o GitHub e verifica o pacote e a assinatura. Confirme a instalação no Android.
+- No Windows v0.13.0, × e Alt+F4 ocultam a janela na área de notificação. O compartilhamento continua ativo. Clique duas vezes no ícone para voltar ou use o botão direito para interromper o compartilhamento ou sair.
 - Para encerrar o acesso, clique em `停止连接` no PC. No celular, `断开连接` remove o pareamento e apaga os rascunhos não enviados. Se a rede cair, confira no PC se o compartilhamento terminou.
 - Para atualizar o DeskLink no Windows, encerre o compartilhamento, saia do aplicativo, instale o novo MSI e faça o pareamento novamente.
 

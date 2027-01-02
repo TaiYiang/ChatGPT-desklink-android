@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f6f9"><title>项目与会话</title>
+<style>
+*{box-sizing:border-box}body{max-width:580px;margin:auto;padding:20px 17px;color:#192a40;background:#f4f6f9;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei UI",sans-serif}
+h1{font-size:27px;margin:0;letter-spacing:-1px}header,article,summary,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header span{font-size:12px;padding:4px 9px;background:#e3eafa;color:#345194;border-radius:8px}
+p,footer{font-size:13px;color:#53647a}#link{margin:12px 0}#link[data-ok=yes]{color:#006b56}
+#match{font:bold 32px/2 Consolas,monospace;letter-spacing:6px;text-align:center;background:white;border-radius:16px}
+input,button{font:inherit;color:inherit;border:0;border-radius:12px;background:white;padding:11px;min-height:44px}
+input{font-size:16px;width:100%;border:1px solid #e2e6ee}button{cursor:pointer;font-size:13px;flex:1}
+nav{gap:6px;margin:10px 0}nav button{padding:8px 3px}button[aria-pressed=true]{background:#203650;color:white}
+summary{font-weight:650;min-height:48px;cursor:pointer;list-style:none;justify-content:flex-start}
+summary::-webkit-details-marker{display:none}summary:before{content:'›';font-size:21px;color:#3764a8}
+details[open] summary:before{transform:rotate(90deg)}summary small{font-weight:400;color:#66788c}
+section{background:white;border-radius:16px;padding:0 14px;border:1px solid #e2e6ee}
+article{padding:15px 0}article+article{border-top:1px solid #e5eaf0}
+b{display:block;font-weight:550;overflow-wrap:anywhere}b small{display:block;font-size:11px;color:#65768b;font-weight:400;letter-spacing:.5px}
+em{white-space:nowrap;font-style:normal;font-weight:600;font-size:13px;color:#596a7f}
+.completed{color:#006b56}.started{color:#3f54a4}.failed,.aborted{color:#9b470c}
+#retry{width:100%;background:#192a40;color:white}footer{padding:14px 3px;font-size:12px}#end{display:block;margin-top:6px}
+</style><script defer src="/phone.js"></script></head>
+<body>
+<header><h1>项目与会话</h1><span id="mode">只读</span></header>
+<p id="link" role="status">正在连接工作电脑…</p>
+<div id="match" hidden></div>
+<button id="retry" hidden>重新连接</button>
+<main hidden>
+<input id="search" aria-label="搜索项目或会话" placeholder="搜索项目或会话" type="search">
+<nav id="filters" aria-label="按最近记录筛选"></nav>
+<div id="list"></div>
+<footer>只显示最近一轮记录。「未见结束」表示已记录开始，当前是否仍在运行未知。<span id="end"></span></footer>
+</main>
+</body></html>

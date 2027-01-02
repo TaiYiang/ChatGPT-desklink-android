@@ -1,0 +1,25 @@
+{
+  "name": "chatgpt-desklink",
+  "version": "0.13.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:desktop": "pwsh -NoProfile -File desktop-connect/build.ps1",
+    "build:android": "pwsh -NoProfile -File android-app/build.ps1",
+    "build:msi": "pwsh -NoProfile -File packaging/windows.ps1"
+  },
+  "dependencies": {
+    "koffi": "3.6.0",
+    "node-win-x64": "25.6.1",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "pngjs": "5.0.0"
+  }
+}

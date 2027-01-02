@@ -1,0 +1,12 @@
+<Obfuscator>
+  <Var name="InPath" value="raw" />
+  <Var name="OutPath" value="protected" />
+  <Var name="KeepPublicApi" value="true" />
+  <Var name="HidePrivateApi" value="true" />
+  <Var name="RenameProperties" value="false" />
+  <Var name="RenameFields" value="true" />
+  <Var name="HideStrings" value="false" />
+  <AssemblySearchPath path="C:\Windows\Microsoft.NET\Framework64\v4.0.30319\WPF" />
+  <Module file="raw\ChatGPT多端互联.exe" />
+  <Module file="raw\DeskLink.Menu.exe" />
+</Obfuscator>
