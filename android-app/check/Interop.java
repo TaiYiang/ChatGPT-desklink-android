@@ -17,8 +17,12 @@ public final class Interop {
         int[] pixels=img.getRGB(0,0,w,h,null,0,w);
         byte[] luma=new byte[w*h];
         for(int i=0;i<luma.length;i++)luma[i]=(byte)(pixels[i]&255);
-        return new QRCodeReader().decode(new BinaryBitmap(new HybridBinarizer(
-            new PlanarYUVLuminanceSource(luma,w,h,0,0,w,h,false)))).getText();
+        // This is the unmodified desktop PNG. Test camera detection separately
+        // in CheckScan, where the code is embedded in a real-sized frame.
+        BinaryBitmap image=new BinaryBitmap(new HybridBinarizer(
+            new PlanarYUVLuminanceSource(luma,w,h,0,0,w,h,false)));
+        return new QRCodeReader().decode(image,
+            Collections.singletonMap(DecodeHintType.PURE_BARCODE,Boolean.TRUE)).getText();
     }
     public static void main(String[] args)throws Exception{
         BufferedReader input=new BufferedReader(new InputStreamReader(System.in,"UTF-8"));
